@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Choza de David - Restaurante de comida española tradicional en Villa de Vallecas, Madrid">
+    <title>La Choza de David - Restaurante Español</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER / NAVEGACIÓN -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>🍽️ La Choza de David</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#horarios">Horarios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN INICIO / HERO -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Bienvenido a La Choza de David</h2>
+            <p>Comida española tradicional y casera en el corazón de Villa de Vallecas</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('contacto')">Reservar</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('menu')">Ver Menú</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN NOSOTROS -->
+    <section id="nosotros" class="nosotros">
+        <div class="container">
+            <h2>¿Quiénes Somos?</h2>
+            <div class="nosotros-content">
+                <div class="nosotros-text">
+                    <p>Somos un restaurante de comida española tradicional y casera muy conocido en Villa de Vallecas. Con un ambiente familiar y de barrio, nos enorgullece ofrecer a nuestros clientes la mejor experiencia culinaria.</p>
+                    <h3>Por qué nos eligen</h3>
+                    <ul class="highlight-list">
+                        <li>✅ Ambiente acogedor y familiar</li>
+                        <li>✅ Trato cercano y personalizado</li>
+                        <li>✅ Raciones abundantes</li>
+                        <li>✅ Servicio rápido y eficiente</li>
+                        <li>✅ Sensación de "comer como en casa"</li>
+                    </ul>
+                </div>
+                <div class="nosotros-features">
+                    <div class="feature-box">
+                        <i class="fas fa-home"></i>
+                        <h4>Salón Interior</h4>
+                        <p>Amplio y confortable</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-umbrella"></i>
+                        <h4>Terraza</h4>
+                        <p>Ambiente al aire libre</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-users"></i>
+                        <h4>Grupos</h4>
+                        <p>Perfecto para eventos</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-box"></i>
+                        <h4>Para Llevar</h4>
+                        <p>Comida para llevar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN MENÚ -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Nuestro Menú</h2>
+            
+            <!-- RACIONES -->
+            <div class="menu-category">
+                <h3>🍴 Raciones</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="item-name">Patatas mixtas (alioli y brava)</span>
+                        <span class="item-price">5 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Patatas alioli o bravas</span>
+                        <span class="item-price">5,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Croquetas caseras de jamón</span>
+                        <span class="item-price">7,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Oreja a la plancha</span>
+                        <span class="item-price">8,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Lacón a la gallega</span>
+                        <span class="item-price">7 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Alitas BBQ</span>
+                        <span class="item-price">7,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Chopitos a la andaluza</span>
+                        <span class="item-price">8 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Calamares a la romana</span>
+                        <span class="item-price">8,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Rejos</span>
+                        <span class="item-price">8 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Sepia a la plancha</span>
+                        <span class="item-price">9 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Parrillada de verduras</span>
+                        <span class="item-price">9 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Gambón al ajillo (12 uds.)</span>
+                        <span class="item-price">12 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Queso curado</span>
+                        <span class="item-price">8 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ARROCES Y PLATOS FUERTES -->
+            <div class="menu-category">
+                <h3>🍚 Arroces y Platos Fuertes</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="item-name">Paella de marisco</span>
+                        <span class="item-price">14,25 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Paella de verduras</span>
+                        <span class="item-price">14,25 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Risotto de setas</span>
+                        <span class="item-price">8,90 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Lasaña vegetal</span>
+                        <span class="item-price">10 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Pechuga de pollo con arroz integral y aguacate</span>
+                        <span class="item-price">12 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Spaghetti boloñesa</span>
+                        <span class="item-price">8,70 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Tortellini de espinaca y ricotta</span>
+                        <span class="item-price">10 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAPAS Y PICOTEO -->
+            <div class="menu-category">
+                <h3>🥘 Tapas y Picoteo</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="item-name">Gambas al ajillo</span>
+                        <span class="item-price">7,20 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Provoleta</span>
+                        <span class="item-price">7 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Huevos rotos con jamón ibérico</span>
+                        <span class="item-price">7,15 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Bravas al horno</span>
+                        <span class="item-price">6 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Almejas a la gallega</span>
+                        <span class="item-price">6,75 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Entraña con chimichurri</span>
+                        <span class="item-price">6 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Navajas a la plancha</span>
+                        <span class="item-price">7,15 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOSTAS Y BOCADOS -->
+            <div class="menu-category">
+                <h3>🥖 Tostas y Bocados</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="item-name">Tosta de pimientos asados con queso de cabra</span>
+                        <span class="item-price">A consultar</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Bagel Texas (doble bacon, cheddar y huevo)</span>
+                        <span class="item-price">6,55 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Bagel Nevada (aguacate, queso crema y salmón)</span>
+                        <span class="item-price">8,60 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Super Nórdico</span>
+                        <span class="item-price">8,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Super Mediterráneo</span>
+                        <span class="item-price">7,50 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- POSTRES -->
+            <div class="menu-category">
+                <h3>🍰 Postres</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="item-name">Tarta de queso clásica</span>
+                        <span class="item-price">5,20 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Cheesecake Lotus</span>
+                        <span class="item-price">5,20 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Brownie</span>
+                        <span class="item-price">4,35 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Lemon Pie</span>
+                        <span class="item-price">5,20 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Carrot Cake</span>
+                        <span class="item-price">5,20 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Tarta chocolate y pistacho</span>
+                        <span class="item-price">5,20 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Cinnamon Roll</span>
+                        <span class="item-price">3,50 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BEBIDAS -->
+            <div class="menu-category">
+                <h3>☕ Bebidas y Cafés</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="item-name">Café</span>
+                        <span class="item-price">1,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Cappuccino</span>
+                        <span class="item-price">1,95 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Café frappé</span>
+                        <span class="item-price">3,50 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Coca-Cola cristal</span>
+                        <span class="item-price">2,60 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Limonada con jengibre</span>
+                        <span class="item-price">3,40 €</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="item-name">Milkshake Oreo</span>
+                        <span class="item-price">5,50 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PLATOS FAMOSOS -->
+            <div class="famous-dishes">
+                <h3>⭐ Nuestros Platos Más Famosos</h3>
+                <div class="dishes-grid">
+                    <div class="dish-card">🍲 Rabo de Toro</div>
+                    <div class="dish-card">🍲 Fabada</div>
+                    <div class="dish-card">🍚 Paella de Marisco</div>
+                    <div class="dish-card">🖤 Pasta Negra con Gulas</div>
+                    <div class="dish-card">🍤 Croquetas Caseras</div>
+                    <div class="dish-card">🥩 Secreto Ibérico</div>
+                    <div class="dish-card">🔥 Churrasco</div>
+                    <div class="dish-card">🍳 Huevos Rotos</div>
+                    <div class="dish-card">🍰 Tarta de Queso</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN HORARIOS -->
+    <section id="horarios" class="horarios">
+        <div class="container">
+            <h2>Horarios</h2>
+            <div class="horarios-content">
+                <div class="horarios-list">
+                    <div class="horario-item">
+                        <span class="dia">Lunes</span>
+                        <span class="hora">Cerrado</span>
+                    </div>
+                    <div class="horario-item">
+                        <span class="dia">Martes</span>
+                        <span class="hora">09:00 - 00:00</span>
+                    </div>
+                    <div class="horario-item">
+                        <span class="dia">Miércoles</span>
+                        <span class="hora">09:00 - 00:00</span>
+                    </div>
+                    <div class="horario-item">
+                        <span class="dia">Jueves</span>
+                        <span class="hora">09:00 - 00:00</span>
+                    </div>
+                    <div class="horario-item">
+                        <span class="dia">Viernes</span>
+                        <span class="hora">09:00 - 00:00</span>
+                    </div>
+                    <div class="horario-item">
+                        <span class="dia">Sábado</span>
+                        <span class="hora">09:00 - 00:00</span>
+                    </div>
+                    <div class="horario-item">
+                        <span class="dia">Domingo</span>
+                        <span class="hora">09:00 - 00:00</span>
+                    </div>
+                </div>
+                <div class="precio-medio">
+                    <h3>💰 Precio Medio</h3>
+                    <p><strong>Menú diario:</strong> 14 € - 18 €</p>
+                    <p><strong>Comida a la carta:</strong> 10 € - 20 € por persona</p>
+                    <p><em>* Compartiendo raciones sale más económico</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2>Contacto y Ubicación</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="info-box">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Dirección</h4>
+                        <p>Plaza Juan de Malasaña, 5<br>Villa de Vallecas, 28031 Madrid</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-phone"></i>
+                        <h4>Teléfonos</h4>
+                        <p><a href="tel:+34910248414">+34 910 24 84 14</a><br>
+                        <a href="tel:+34654100890">+34 654 10 08 90</a></p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-utensils"></i>
+                        <h4>Servicios</h4>
+                        <p>Reservas • Grupos<br>Menú Diario • Para Llevar</p>
+                    </div>
+                </div>
+                <div class="contacto-form">
+                    <h3>Envíanos un Mensaje</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Tu nombre" required>
+                        <input type="email" placeholder="Tu email" required>
+                        <input type="text" placeholder="Teléfono (opcional)">
+                        <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 La Choza de David. Todos los derechos reservados.</p>
+            <p>Comida española tradicional en Villa de Vallecas, Madrid</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
